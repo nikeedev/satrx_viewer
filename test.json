@@ -1,0 +1,32 @@
+{
+    "aweersat": {
+        "norad": 12345,
+        "status": "active",
+        "inOrbit": true, 
+        "lastEdited": 1773795129, 
+        "notes": "This is a test satellite used for testing the JSON format.", 
+        "downlinks": [
+            {
+                "status": "active",
+                "protocol": "LRPT", 
+                "frequency": 137620000, 
+                "bw": 134000,
+                "symbolrate": 9600, 
+                "pol": "H",
+                "modulation": "OQPSK", 
+                "isGlobal": false, 
+                "locationNotes": "Kiruna (Sweden); Redu (Belgium)",
+                "notes": "This is the main downlink, active since launch."
+            }
+        ],
+        "uplinks": [
+            {
+                "status": "planned",
+                "modulation": "BPSK",
+                "frequency": 145900000,
+                "pol": "H",
+                "notes": "This is a planned uplink, not active yet."
+            }
+        ]
+    }
+}
